@@ -1,6 +1,6 @@
 <img width="1174" height="379" alt="pyx-github" src="https://github.com/user-attachments/assets/cb5eeff3-71c8-4ea6-97b6-5d2cb22f5bb5" />
 
-Pyx (皮影戏) is a specialist tonal speech tool for tonal language study in the classroom, self-study environments and tone phonetics and speech prosody research.
+Pyx (皮影戏) is a specialist tonal speech toolkit for tonal language study in the classroom, self-study environments and tone phonetics and speech prosody research.
 
 <img width="1919" height="1012" alt="focus-analysis" src="https://github.com/user-attachments/assets/88a60ce8-f0a9-4a57-8272-db108780cd8c" />
 <img width="1920" height="1048" alt="pyx4" src="https://github.com/user-attachments/assets/5c358c27-f201-4364-b1a8-18ac3edf2d67" />
