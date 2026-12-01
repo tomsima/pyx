@@ -1,8 +1,10 @@
+<img width="1920" height="1048" alt="pyx2" src="https://github.com/user-attachments/assets/d575657c-9eab-4725-b9e5-4adce74d7da3" />
 <img width="1174" height="379" alt="pyx-github" src="https://github.com/user-attachments/assets/cb5eeff3-71c8-4ea6-97b6-5d2cb22f5bb5" />
 
 Pyx (皮影戏) is a specialist tonal speech toolkit for tonal language study in the classroom, self-study environments and tone phonetics and speech prosody research.
 
 <img width="1920" height="1048" alt="pyx4" src="https://github.com/user-attachments/assets/5c358c27-f201-4364-b1a8-18ac3edf2d67" />
+<img width="1920" height="1048" alt="pyx2" src="https://github.com/user-attachments/assets/11b5e243-67fa-48a5-89ad-d6fd1363c59d" />
 <img width="1920" height="1048" alt="pyx1" src="https://github.com/user-attachments/assets/d8d4a9dc-4fef-4d52-b962-23d837057508" />
 <img width="1920" height="1048" alt="pyx5" src="https://github.com/user-attachments/assets/7896c001-8a6f-4525-a0d2-074bc6464445" />
 
