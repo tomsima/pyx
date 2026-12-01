@@ -1,14 +1,17 @@
 <img width="1174" height="379" alt="pyx-github" src="https://github.com/user-attachments/assets/e6ec2779-8c3b-4e4a-949a-f9da16f7ec10" />
 
-Pyx (皮影戏) is a specialist language shadowing tool currently in development for tonal language study in the classroom and in self-study environments.
+Pyx (皮影戏) is a specialist tonal speech tool for tonal language study in the classroom, self-study environments and tone phonetics and speech prosody research.
 
 <img width="1919" height="1012" alt="focus-analysis" src="https://github.com/user-attachments/assets/88a60ce8-f0a9-4a57-8272-db108780cd8c" />
+<img width="1920" height="1048" alt="pyx5" src="https://github.com/user-attachments/assets/7896c001-8a6f-4525-a0d2-074bc6464445" />
+<img width="1920" height="1048" alt="pyx4" src="https://github.com/user-attachments/assets/5c358c27-f201-4364-b1a8-18ac3edf2d67" />
+<img width="1920" height="1048" alt="pyx1" src="https://github.com/user-attachments/assets/d8d4a9dc-4fef-4d52-b962-23d837057508" />
 
 Pyx integrates audio shadowing capabilities with pitch and tone visualisation to address the needs of tonal language learners in the classroom. Students and instructors can observe visualised tones and make recordings that can be plotted to an overlapping contour line for instant and objective visual and aural feedback.
 
 Pyx is specifically designed for the study of Chinese languages, allowing visual insight and feedback into the actual tones of each character-associated syllable, rather than an alternative reliance on canonical tone defintions or abstracted phonological tone descriptions. The aim is to develop a useful tool for studying Chinese languages and lesser-documented dialects in particular, for which tone study remains a largely insurmountable barrier for the non-native student, but can also be used for the study of any tonal language and is intended to be adapted for independent study usage in the near future.
 
-The latest alpha of pyx integrates a basic version of the qTA model (quantitative Target Approximation, see Xu, Y. & Prom-on, S. (2010-present year). qTAtrainer.praat. Available from: http://www.homepages.ucl.ac.uk/~uclyyix/qTAtrainer/) for synthetic tone contour generation. This can be very helpful for seeing how stress and focus manipulate overall sentence-level tone contour.
+Pyx integrates a basic version of the qTA model (quantitative Target Approximation, see Xu, Y. & Prom-on, S. (2010-present year). qTAtrainer.praat. Available from: http://www.homepages.ucl.ac.uk/~uclyyix/qTAtrainer/) for synthetic tone contour generation.
 
 ## Features
 
@@ -21,6 +24,9 @@ The latest alpha of pyx integrates a basic version of the qTA model (quantitativ
 - pitch and octave adjustment to align different voice pitches during speaker comparison
 - manual contour draw tool for missed vocal pulses and octave adjustment for misaligned octave correction
 - focus modelling for tone-intonation interaction analysis
+- ability to integrate periogram visualisation (https://github.com/finkelbert/ProPer_Projekt/tree/master)
+- researcher tools for testing tone production and perception in experiment conditions
+- study tools for shadowing randomised sentences from a personalised sentence bank
 
 ## Installation
 
